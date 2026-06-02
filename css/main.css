@@ -1,0 +1,153 @@
+:root{
+    --primary:#2563eb;
+    --secondary:#0f172a;
+    --light:#ffffff;
+    --dark:#1e293b;
+    --card:#f8fafc;
+    --transition:0.3s ease;
+}
+
+/* Dark Theme */
+
+.dark-theme{
+    --light:#0f172a;
+    --dark:#ffffff;
+    --card:#1e293b;
+}
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--light);
+    color:var(--dark);
+    transition:var(--transition);
+}
+
+/* Links */
+
+a{
+    text-decoration:none;
+}
+
+/* Images */
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* Section */
+
+.section{
+    width:90%;
+    max-width:1200px;
+    margin:80px auto;
+}
+
+/* Titles */
+
+.section__title{
+    text-align:center;
+    font-size:40px;
+    color:var(--primary);
+    margin-bottom:40px;
+}
+
+/* Cards */
+
+.card{
+    background:var(--card);
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Button */
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:var(--primary);
+    color:white;
+    padding:12px 24px;
+    border-radius:8px;
+    transition:var(--transition);
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+/* Skills */
+
+.skill{
+    background:var(--primary);
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+    font-weight:500;
+    transition:var(--transition);
+}
+
+.skill:hover{
+    transform:translateY(-5px);
+}
+
+/* Project Cards */
+
+.project-card{
+    background:var(--card);
+    padding:25px;
+    border-radius:15px;
+    color:var(--dark);
+    transition:var(--transition);
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+}
+
+.project-card h3{
+    margin-bottom:15px;
+}
+
+.project-card p{
+    margin-bottom:15px;
+}
+
+.project-card span{
+    color:var(--primary);
+    font-weight:600;
+}
+
+/* Advanced Selectors */
+
+.project-card:nth-child(odd){
+    border-top:4px solid var(--primary);
+}
+
+.skill:first-child{
+    background:#1d4ed8;
+}
+
+.header__menu li:last-child a{
+    color:#60a5fa;
+}
+
+.card p::first-letter{
+    font-size:1.5rem;
+    font-weight:bold;
+}

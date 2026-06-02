@@ -1,0 +1,99 @@
+/* =========================
+   FADE IN ANIMATION
+========================= */
+
+@keyframes fadeIn {
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* =========================
+   SLIDE IN ANIMATION
+========================= */
+
+@keyframes slideIn {
+
+    from{
+        opacity:0;
+        transform:translateX(-40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+
+}
+
+/* =========================
+   HERO ANIMATION
+========================= */
+
+.hero{
+    animation:fadeIn 1s ease-in-out;
+}
+
+/* =========================
+   SECTION ANIMATION
+========================= */
+
+.section{
+    animation:slideIn 1s ease-in-out;
+}
+
+/* =========================
+   IMAGE EFFECT
+========================= */
+
+.hero__image{
+    transition:0.4s ease;
+}
+
+.hero__image:hover{
+    transform:scale(1.05);
+}
+
+/* =========================
+   PROJECT CARD EFFECT
+========================= */
+
+.project-card{
+    transition:0.3s ease;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+/* =========================
+   SKILL EFFECT
+========================= */
+
+.skill{
+    transition:0.3s ease;
+}
+
+.skill:hover{
+    transform:scale(1.05);
+}
+
+/* =========================
+   BUTTON EFFECT
+========================= */
+
+.btn{
+    transition:0.3s ease;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
